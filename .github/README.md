@@ -40,6 +40,7 @@ Looking to configure shelf life? Try out [jcdcdev.Eco.SeedStorage](https://mod.i
 ## Version Table
 | Version | Core Version | Game Version |
 |-----|---------| -----------|
+| [14.1.0](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/14.1.0) | [14.1.0](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/14.1.0) | 14.1 |
 | [14.0.3](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/14.0.3) | [14.0.3](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/14.0.3) | 14.0.3 |
 | [14.0.2](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/14.0.2) | [14.0.2](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/14.0.2) | 14.0.2 |
 | [14.0.1](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/14.0.1) | [14.0.1](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/14.0.1) | 14.0.1 |
