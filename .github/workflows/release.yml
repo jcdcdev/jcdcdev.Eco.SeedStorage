@@ -12,6 +12,7 @@ on:
 jobs:
   determine-version:
     name: determine version
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     outputs:
       semVer: ${{ steps.gitversion.outputs.semVer }}

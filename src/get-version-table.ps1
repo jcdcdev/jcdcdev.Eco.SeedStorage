@@ -104,7 +104,7 @@ function Check-Tags
 {
     git fetch --all --tags
 
-    $tags = git tag
+    $tags = git tag | Where-Object { $_ }
 
     $results = @()
     foreach ($tag in $tags)
@@ -154,10 +154,32 @@ $markdownTable = @"
 |-----|---------| -----------|`n
 "@
 
-$results = $results | Sort-Object -Property Tag -Descending
+function Get-VersionSortKey
+{
+    param (
+        [string]$tag
+    )
+
+    $numeric = ($tag -split "-")[0] -replace "[^0-9.]", ""
+    try
+    {
+        return [version]$numeric
+    }
+    catch
+    {
+        return [version]"0.0"
+    }
+}
+
+$results = $results | Sort-Object -Descending -Property @{ Expression = { Get-VersionSortKey -tag $_.Tag } }, Tag
 
 $results | ForEach-Object {
-    if ($_.Version -eq "N/A")
+    if (-not $_.Tag)
+    {
+        return
+    }
+
+    if ([string]::IsNullOrWhiteSpace($_.Version) -or $_.Version -eq "N/A")
     {
         $versionTxt = "N/A"
     }

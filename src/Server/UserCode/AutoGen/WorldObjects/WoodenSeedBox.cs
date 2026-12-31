@@ -68,10 +68,9 @@ namespace Eco.Mods.TechTree
                 Localizer.DoStr("Wooden Seed Box"),
                 new List<IngredientElement>
                 {
-                    new("HewnLog", 10, typeof(FarmingSkill),
-                        typeof(FarmingLavishResourcesTalent)),
-                    new("WoodBoard", 12, typeof(FarmingSkill),
-                        typeof(FarmingLavishResourcesTalent))
+                    new("HewnLog", 8, typeof(FarmingSkill)),
+                    new("WoodBoard", 8, typeof(FarmingSkill)),
+                    new(typeof(PlantFibersItem), 4, typeof(FarmingSkill))
                 },
                 new List<CraftingElement>
                 {
@@ -80,9 +79,7 @@ namespace Eco.Mods.TechTree
             Recipes = new List<Recipe> { recipe };
             ExperienceOnCraft = 3;
             LaborInCalories = CreateLaborInCaloriesValue(60, typeof(FarmingSkill));
-            CraftMinutes = CreateCraftTimeValue(typeof(WoodenSeedBoxRecipe), 2,
-                typeof(FarmingSkill), typeof(FarmingFocusedSpeedTalent),
-                typeof(FarmingParallelSpeedTalent));
+            CraftMinutes = CreateCraftTimeValue(typeof(WoodenSeedBoxRecipe), 2, typeof(FarmingSkill));
             Initialize(Localizer.DoStr("Wooden Seed Box"), typeof(WoodenSeedBoxRecipe));
             CraftingComponent.AddRecipe(typeof(ToolBenchObject), this);
         }

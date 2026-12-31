@@ -22,7 +22,7 @@ Adds two new blocks to dramatically increase storage capacity and shelf life of 
 ![In game screenshot of the Wooden Seed Box inventory](https://raw.githubusercontent.com/jcdcdev/jcdcdev.Eco.SeedStorage/main/docs/screenshots/2-in-game-seed-box.png)
 
 - 16 slots
-    - 400 items
+    - 1600 items (100 per stack)
 - Shelf Life Multiplier = 1.5
 
 ### Seed Bank
@@ -30,12 +30,12 @@ Adds two new blocks to dramatically increase storage capacity and shelf life of 
 ![In game screenshot of the Seed Bank inventory](https://raw.githubusercontent.com/jcdcdev/jcdcdev.Eco.SeedStorage/main/docs/screenshots/3-in-game-seed-bank.png)
 
 - 56 slots (one for each seed item)
-    - 4000 items
+    - 56000 items (1000 per stack)
 - Shelf Life Multiplier = 4.0
 
 ### Configure Shelf Life
 
-Looking to configure shelf life? Try out [jcdcdev.Eco.SeedStorage](https://mod.io/g/eco/m/jcdcdevecoSeedStorage)!
+Looking to configure shelf life? Try out [jcdcdev.Eco.ShelfLife](https://mod.io/g/eco/m/jcdcdevecoshelflife)!
 
 ## Version Table
 | Version | Core Version | Game Version |
@@ -65,6 +65,10 @@ Looking to configure shelf life? Try out [jcdcdev.Eco.SeedStorage](https://mod.i
 | [12.0.2](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/12.0.2) | [12.0.2](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/12.0.2) | 12.0.2 |
 | [12.0.1](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/12.0.1) | [12.0.1](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/12.0.1) | 12.0.1 |
 | [12.0.0](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/12.0.0) | [12.0.0](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/12.0.0) | 12.0 |
+| [11.1.13](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.13) | [11.1.13](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.13) | 11.1.13 |
+| [11.1.12](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.12) | [11.1.12](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.12) | 11.1.12 |
+| [11.1.11](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.11) | [11.1.11](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.11) | 11.1.11 |
+| [11.1.10](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.10) | [11.1.10](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.10) | 11.1.10 |
 | [11.1.9](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.9) | [11.1.9](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.9) | 11.1.9 |
 | [11.1.8](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.8) | [11.1.8](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.8) | 11.1.8 |
 | [11.1.7](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.7) | [11.1.7](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.7) | 11.1.7 |
@@ -73,10 +77,6 @@ Looking to configure shelf life? Try out [jcdcdev.Eco.SeedStorage](https://mod.i
 | [11.1.4](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.4) | [11.1.4](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.4) | 11.1.4 |
 | [11.1.3](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.3) | [11.1.3](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.3) | 11.1.3 |
 | [11.1.2](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.2) | [11.1.2](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.2) | 11.1.2 |
-| [11.1.13](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.13) | [11.1.13](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.13) | 11.1.13 |
-| [11.1.12](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.12) | [11.1.12](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.12) | 11.1.12 |
-| [11.1.11](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.11) | [11.1.11](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.11) | 11.1.11 |
-| [11.1.10](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.10) | [11.1.10](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.10) | 11.1.10 |
 | [11.1.1](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.1) | [11.1.1](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.1) | 11.1.1 |
 | [11.1.0](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.1.0) | [11.1.0](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.1.0) | 11.1 |
 | [11.0.7](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/11.0.7) | [11.0.7](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/11.0.7) | 11.0.6 |
@@ -100,4 +100,3 @@ Looking to configure shelf life? Try out [jcdcdev.Eco.SeedStorage](https://mod.i
 | [0.2.0](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/0.2.0) | N/A | 9.7.10 |
 | [0.1.1](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/0.1.1) | N/A | 9.7.10 |
 | [0.1.0](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/0.1.0) | N/A | 9.7.10 |
-| [](https://github.com/jcdcdev/jcdcdev.Eco.SeedStorage/releases/tag/) | [](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/) |  |
