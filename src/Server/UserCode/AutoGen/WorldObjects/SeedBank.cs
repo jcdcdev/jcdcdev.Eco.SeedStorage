@@ -79,7 +79,7 @@ namespace Eco.Mods.TechTree
             LaborInCalories = CreateLaborInCaloriesValue(600, typeof(FarmingSkill));
             CraftMinutes = CreateCraftTimeValue(typeof(SeedBankRecipe), 10,
                 typeof(FarmingSkill), typeof(FarmingFocusedSpeedTalent),
-                typeof(FarmingFocusedSpeedTalent));
+                typeof(FarmingParallelSpeedTalent));
 
             Initialize(Localizer.DoStr("Seed Bank"), typeof(SeedBankRecipe));
             CraftingComponent.AddRecipe(typeof(ToolBenchObject), this);

@@ -15,6 +15,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
         with:
+          ref: main
           fetch-depth: 0
       - name: Get README
         id: get-readme
@@ -27,6 +28,8 @@ jobs:
           } >> "$GITHUB_OUTPUT"
       - name: Checkout repository
         uses: actions/checkout@v6
+        with:
+          ref: main
       - name: Update README
         shell: pwsh
         run: |
@@ -47,7 +50,7 @@ jobs:
           Set-Content -Path ".github/README.md" -Value $newReadme
           git add .github/README.md
           git commit -m "doc: Update version table"
-          git push origin
+          git push origin main
       - name: Sync with mod.io
         uses: jcdcdev/jcdcdev.Github.ModioSyncDocs@0.1.30
         with:
