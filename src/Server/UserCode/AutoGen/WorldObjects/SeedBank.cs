@@ -65,9 +65,10 @@ namespace Eco.Mods.TechTree
                 Localizer.DoStr("Seed Bank"),
                 new List<IngredientElement>
                 {
-                    new(typeof(IronPipeItem), 6, typeof(FarmingSkill), typeof(FarmingLavishResourcesTalent)),
-                    new(typeof(IronBarItem), 8, typeof(FarmingSkill), typeof(FarmingLavishResourcesTalent)),
-                    new("Lumber", 20, typeof(FarmingSkill), typeof(FarmingLavishResourcesTalent))
+                    new(typeof(IronPipeItem), 6, typeof(FarmingSkill)),
+                    new(typeof(IronBarItem), 8, typeof(FarmingSkill)),
+                    new("Lumber", 20, typeof(FarmingSkill)),
+                    new(typeof(PlantFibersItem), 20, typeof(FarmingSkill))
                 },
                 new List<CraftingElement>
                 {
@@ -75,14 +76,12 @@ namespace Eco.Mods.TechTree
                 });
 
             Recipes = new List<Recipe> { recipe };
-            ExperienceOnCraft = 3;
+            ExperienceOnCraft = 8;
             LaborInCalories = CreateLaborInCaloriesValue(600, typeof(FarmingSkill));
-            CraftMinutes = CreateCraftTimeValue(typeof(SeedBankRecipe), 10,
-                typeof(FarmingSkill), typeof(FarmingFocusedSpeedTalent),
-                typeof(FarmingParallelSpeedTalent));
+            CraftMinutes = CreateCraftTimeValue(typeof(SeedBankRecipe), 10, typeof(FarmingSkill));
 
             Initialize(Localizer.DoStr("Seed Bank"), typeof(SeedBankRecipe));
-            CraftingComponent.AddRecipe(typeof(ToolBenchObject), this);
+            CraftingComponent.AddRecipe(typeof(FarmersTableObject), this);
         }
     }
 }
